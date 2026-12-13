@@ -136,7 +136,7 @@ describe('updating and deleting', () => {
     const id = new mongoose.Types.ObjectId();
     const res = await request(app)[method](`${URL}/${id}`);
     expect(res.status).toBe(404);
-    expect(res.body.message).toBe('Queue not found');
+    expect(res.body.message).toBe('Appointment not found');
   });
 
   test.each(['put', 'delete'])('%s returns a message on a server error', async (method) => {

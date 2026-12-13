@@ -53,7 +53,7 @@ router.put("/:id", async (req, res) => {
   try {
     const queue = await Queue.findById(req.params.id);
     if (!queue) {
-      return res.status(404).json({ message: "Queue not found" });
+      return res.status(404).json({ message: "Appointment not found" });
     }
     queue.isAvailable = !queue.isAvailable;
 
@@ -68,10 +68,10 @@ router.delete("/:id", async (req, res) => {
   try {
     const queue = await Queue.findById(req.params.id);
     if (!queue) {
-      return res.status(404).json({ message: "Queue not found" });
+      return res.status(404).json({ message: "Appointment not found" });
     }
     await queue.deleteOne();
-    res.json({ message: "Queue deleted successfully" });
+    res.json({ message: "Appointment deleted successfully" });
   } catch (error) {
     res.status(500).json({ message: error.message });
   }

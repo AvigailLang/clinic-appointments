@@ -97,13 +97,13 @@ const AddQueueForm = () => {
                         checked={isAvailable}
                         onChange={(e) => setIsAvailable(e.target.checked)}
                     />
-                    The queue is available immediately.
+                    The appointment is available
                 </label>
             </div>
 
             {formError && <p className="form-error" role="alert" dir="ltr">{formError}</p>}
 
-            <button type="submit" className="submit-btn" disabled={isSaving}>Add a queue</button>
+            <button type="submit" className="submit-btn" disabled={isSaving}>Add appointment</button>
         </form>
     );
 };

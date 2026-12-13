@@ -22,7 +22,7 @@ const QueuesList = () => {
 
     return (
         <div className="queues-list-container">
-            <h2>Queue list</h2>
+            <h2>Appointments</h2>
 
             <div className="queues-filters">
                 <div className="form-group">
@@ -52,9 +52,9 @@ const QueuesList = () => {
             </div>
 
             {queues.length === 0 ? (
-                <p>There are no queues available in the system. Please add a new queue.</p>
+                <p>There are no appointments yet. Please add a new one.</p>
             ) : filteredQueues.length === 0 ? (
-                <p>No queues match the selected filters.</p>
+                <p>No appointments match the selected filters.</p>
             ) : (
                 <div className="queues-grid">
                     {filteredQueues.map(queue => (
